@@ -1,0 +1,152 @@
+.listings-hero {
+  background: linear-gradient(135deg, #1e293b, #1e40af);
+  padding: 3rem 2rem;
+  text-align: center;
+  color: #fff;
+}
+
+.listings-hero h1 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.listings-search {
+  display: flex;
+  gap: 0.75rem;
+  max-width: 700px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 0.5rem;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.listings-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem;
+  color: #1e293b;
+  background: transparent;
+}
+
+.listings-body {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+  display: flex;
+  gap: 2rem;
+}
+
+.filters-sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  height: fit-content;
+  border: 1px solid #e2e8f0;
+  position: sticky;
+  top: 85px;
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.filter-header h3 {
+  font-size: 1rem;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.clear-btn {
+  background: none;
+  border: none;
+  color: #3b82f6;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.filter-group {
+  margin-bottom: 1.5rem;
+}
+
+.filter-group h4 {
+  font-size: 0.88rem;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #475569;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+.filter-option input {
+  accent-color: #3b82f6;
+  cursor: pointer;
+}
+
+.listings-results {
+  flex: 1;
+}
+
+.results-header {
+  margin-bottom: 1.2rem;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.results-header strong {
+  color: #1e293b;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+}
+
+.no-results {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #64748b;
+}
+
+.no-results h3 {
+  font-size: 1.3rem;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.no-results button {
+  margin-top: 1.2rem;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 0.65rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .listings-body { flex-direction: column; }
+  .filters-sidebar { width: 100%; position: static; }
+  .results-grid { grid-template-columns: 1fr; }
+}
